@@ -191,3 +191,15 @@ body {
   color: wheat;
   border-radius: 5px;
 }
+
+/* Page catalogue */
+
+.catalog {
+  margin: 2em;
+  background-image: url(https://www.maxicoffee.com/image/tetieres/categories/thumbnails/all_grain_3.jpg.pagespeed.ce.ajXOHE5vZg.jpg);
+  width: 100vw;
+  height: 30vh;
+  background-size: cover;
+  background-repeat:no-repeat;
+  background-position: center center;
+}
