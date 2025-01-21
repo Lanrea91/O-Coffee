@@ -224,7 +224,7 @@ body {
 
 .catalog {
   margin-top: 2em;
-  background-image: url(/Integration/images/baniere.jpg);
+  background-image: url(/Integration/images/banniere.jpg);
   width: 100vw;
   height: 30vh;
   background-size: cover;
@@ -259,6 +259,13 @@ body {
   grid-template-columns: repeat(auto-fill, minmax(30vw, 1fr));
   gap: 10px;
   margin: 1em;
+}
+
+#see-all-products-button {
+  margin: 2rem auto 0 auto;
+  background-color: #9e7458;
+  border-radius: 5px;
+  border: none;
 }
 
 @media (max-width: 425px) {

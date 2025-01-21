@@ -1,0 +1,25 @@
+.banner-img {
+  padding: 1em 2em 1em 2em;
+  min-height: 20%;
+  min-width: 100%;
+}
+
+.article {
+  border: 1px dashed black;
+  margin: 1em 4em 1em 2em;
+}
+
+.article-img {
+  border-radius: 5px;
+  padding : 1em;
+}
+
+.article-description {
+  list-style-type: none;
+}
+
+#article-button {
+  width: 12em;
+  margin-left: 2em;
+  margin-bottom: 0.5em;
+}
