@@ -1,7 +1,6 @@
 // Toujours commencer par importer les variables d'environnement !
 import "dotenv/config";
 import path from "node:path";
-
 import express from "express";
 
 // on importe le router
