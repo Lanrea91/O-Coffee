@@ -2,6 +2,8 @@
 
 <script defer src="../js/catalog.js"></script>
 
+</head>
+
 <%- include('partials/header') %>
 
 <main>
@@ -17,7 +19,7 @@
     <div class="slider-container-product only-display-3-articles">
       <% for (const product of products) { %>
         <article class="slide"> 
-          <img class="slide-img" src="images/coffees/<%=product.reference%>.png" alt="illustration du type de café">
+          <img class="slide-img" src="../images/coffees/<%=product.reference%>.png" alt="illustration du type de café">
           <div class="text-overlay">
             <h3 class="text-overlay-title"><%=product.name%></h3>
             <button class="catalog-button"><a class="catalog-link" href="/produit/<%=product.reference%>"> Découvrir </a></button>

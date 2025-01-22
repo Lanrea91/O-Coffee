@@ -1,25 +1,24 @@
 <%- include('partials/head') %>
-
-<link rel="stylesheet" href="./css/produit.css">
-
+<link rel="stylesheet" href="../css/produit.css">
+</head>
 <%- include('partials/header') %>
 
 <main>
   <div class="banner">
-    <img class="banner-img" src="./images/type-cafe.jpg" alt="bannière avec des grains de café">
+    <img class="banner-img" src="../images/type-cafe.jpg" alt="bannière avec des grains de café">
   </div>
   <article class="article">
-    <h1 class="article-title">Café du Pérou</h1>
-    <img class="article-img" src="./images/coffees/100955890.png" alt="Café du Pérou">
+    <h1 class="article-title"><%=product.name %></h1>
+    <img class="article-img" src="../images/coffees/<%=product.reference%>.png" alt="<%product.name%>">
     <ul class="article-description">
-      <li><b>Description : </b>Café fort et concentré préparé en faisant passer de l'eau chaude à travers du café finement moulu.</li>
-      <li>Référence : 100955890</li>
-      <li><b>Origine : </b>Italie</li>
-      <li><b>Prix au kilo : </b>20.99 €</li>
-      <li><b>Caractéristique principale : </b>Corsé</li>
-      <li><b>Disponible : </b>Oui</li>
+      <li><b>Description : </b><%=product.description%></li>
+      <li><b>Référence : </b><%=product.reference%></li>
+      <li><b>Origine : </b><%=product.origin%></li>
+      <li><b>Prix au kilo : </b><%=product.price%> €</li>
+      <li><b>Caractéristique principale : </b><%=product.spec%></li>
+      <li><b>Disponible : </b><%=product.available%></li>
     </ul>
-    <button class="catalog-button" id="article-button"><a class="catalog-link" href="catalogue.html">Catalogue </a></button>
+    <button class="catalog-button" id="article-button"><a class="catalog-link" href="/catalogue">Catalogue </a></button>
   </article>
 </main>
 

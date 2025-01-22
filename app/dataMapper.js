@@ -15,7 +15,7 @@ const dataMapper = {
 
   getOneProduct: async (id) => {
     const sql = {
-      text: `SELECT * FROM coffee WHERE id = $1;`,
+      text: `SELECT * FROM coffee WHERE reference = $1;`,
       values: [id],
     };
     const result = await client.query(sql);

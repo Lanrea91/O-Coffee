@@ -224,7 +224,7 @@ body {
 
 .catalog {
   margin-top: 2em;
-  background-image: url(/Integration/images/banniere.jpg);
+  background-image: url(../images/banniere.jpg);
   width: 100vw;
   height: 30vh;
   background-size: cover;

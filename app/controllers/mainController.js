@@ -21,7 +21,7 @@ const mainController = {
 
   showProductPage: async (req, res) => {
     try {
-      const productId = Number(req.params.productId);
+      const productId = Number(req.params.reference);
       const product = await dataMapper.getOneProduct(productId);
       if (!product) {
         return res.status(404).render("404");

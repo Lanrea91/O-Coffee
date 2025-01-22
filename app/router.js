@@ -10,7 +10,7 @@ router.get('/', mainController.showHomepage);
 router.get('/catalogue', mainController.showCatalogPage);
 
 //page produit
-router.get('/produit/:id', mainController.showProductPage);
+router.get('/produit/:reference', mainController.showProductPage);
 
 // on exporte le router
 export default router;
