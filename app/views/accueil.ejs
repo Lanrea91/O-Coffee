@@ -9,7 +9,7 @@
       <p class="description-paragraph">Bienvenue dans notre boutique, où règne une ambiance chaleureuse et accueillante qui éveille tous vos sens. Dès que vous franchirez la porte, vous serez enveloppé d'une douce symphonie d'arômes envoûtants de café fraîchement moulu. 
       <br>
       Alors venez tentez l'expérience !</p>
-      <button class="catalog-button"><a class="catalog-link" href="catalogue.html"> Voir le catalogue </a></button>
+      <button class="catalog-button"><a class="catalog-link" href="/catalogue"> Voir le catalogue </a></button>
     </div>
     <div>
       <img class="description-picture" src="images/about.jpg" alt="Tasses de café">
@@ -19,27 +19,16 @@
   <section class="news">
     <h2 class="news-title">Nouveautés</h2>
     <div class="slider-container">
+
+      <% for (const lastProduct of lastProducts) { %>
         <div class="slide"> 
-          <img class="slide-img" src="images/coffees/100955890.png" alt="">
+          <img class="slide-img" src="images/coffees/<%= lastProduct.reference %>.png" alt="">
           <div class="text-overlay">
-            <h3 class="text-overlay-title">Espresso</h3>
-            <button class="catalog-button"><a class="catalog-link" href="produit.html"> Découvrir </a></button>
+            <h3 class="text-overlay-title"><%= lastProduct.name  %></h3>
+            <button class="catalog-button"><a class="catalog-link" href="/produit/<%= lastProduct.id %>"> Découvrir </a></button>
           </div>
         </div>
-        <div class="slide">
-          <img class="slide-img" src="images/coffees/100955894.png" alt="">
-          <div class="text-overlay">
-            <h3 class="text-overlay-title">Columbian</h3>
-            <button class="catalog-button"><a class="catalog-link" href="produit.html"> Découvrir </a></button>
-          </div>
-        </div>
-        <div class="slide">
-          <img class="slide-img" src="images/coffees/105589090.png" alt="">
-          <div class="text-overlay">
-            <h3 class="text-overlay-title">Yirgacheffe</h3>
-            <button class="catalog-button"><a class="catalog-link" href="produit.html"> Découvrir </a></button>
-          </div>
-      </div>
+        <% } %>
     </div>
   </section>
 

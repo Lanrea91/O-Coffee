@@ -261,6 +261,10 @@ body {
   margin: 1em;
 }
 
+.only-display-3-articles article:nth-child(n+4) {
+  display: none;
+}
+
 #see-all-products-button {
   margin: 2rem auto 0 auto;
   background-color: #9e7458;
