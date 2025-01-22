@@ -1,14 +1,35 @@
+import dataMapper from "../dataMapper.js";
+
 const mainController = {
-  showHomepage: (req, res) => {
-    res.render("accueil");
+  showHomepage: async (req, res) => {
+    try {
+      const lastProducts = await dataMapper.getLastProducts();
+      res.render("accueil", {lastProducts});
+    }catch (error) {
+      res.status(500).send(error);
+    }
   },
 
-  showCatalogPage: (req, res) => {
-    res.render("catalogue");
+  showCatalogPage: async (req, res) => {
+    try {
+      const products = await dataMapper.getAllProducts();
+      res.render("catalogue", {products});
+    } catch (error) {
+      res.status(500).send(error);
+    }
   },
 
-  showProductPage: (req, res) => {
-    res.render("produit");
+  showProductPage: async (req, res) => {
+    try {
+      const productId = Number(req.params.productId);
+      const product = await dataMapper.getOneProduct(productId);
+      if (!product) {
+        return res.status(404).render("404");
+    }
+    res.render("produit", {product});
+    } catch (error) {
+    res.status(500).send(error);
+    }
   },
 };
 

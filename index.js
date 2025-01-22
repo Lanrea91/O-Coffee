@@ -18,6 +18,8 @@ app.use(express.static("Integration"));
 app.set("views", path.join(import.meta.dirname, "app", "views"));
 app.set("view engine", "ejs");
 
+// Favicon static route
+app.use("/favicon.ico", express.static("./Integration/images/logo.svg"));
 
 // routage !
 app.use(router);
