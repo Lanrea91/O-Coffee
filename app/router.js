@@ -18,6 +18,9 @@ router.get('/boutique', mainController.showShopPage);
 //page contact
 router.get('/contact', mainController.showContactPage)
 
+//page a propos
+router.get('/a-propos', mainController.showAproposPage);
+
 router.use((req, res) => {
   res.status(404).render("404");
 });

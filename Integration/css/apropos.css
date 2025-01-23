@@ -1,0 +1,13 @@
+.apropos {
+  margin:auto;
+  width: 70vw;
+}
+
+.apropos h2 {
+  padding-top: 2em ;
+  padding-bottom: 2em;
+}
+
+.apropos p {
+  padding-bottom: 2em;
+}

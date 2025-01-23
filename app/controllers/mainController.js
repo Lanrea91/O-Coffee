@@ -36,6 +36,10 @@ const mainController = {
   showContactPage(req, res) {
     res.render("contact")
   },
+
+  showAproposPage(req, res) {
+    res.render("apropos")
+  },
 };
 
 export default mainController;
