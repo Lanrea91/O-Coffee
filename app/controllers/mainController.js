@@ -32,6 +32,10 @@ const mainController = {
   showShopPage(req, res) {
     res.render("boutique")
   },
+
+  showContactPage(req, res) {
+    res.render("contact")
+  },
 };
 
 export default mainController;

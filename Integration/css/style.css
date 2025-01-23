@@ -282,6 +282,11 @@ body {
   min-width: 100%;
 }
 
+.nav-footer {
+  display: flex;
+  align-items: flex-end;
+}
+
 
 @media (max-width: 425px) {
   .navbar-nav {

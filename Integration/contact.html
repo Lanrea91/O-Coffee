@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="La boutique de oCoffee des frères Pepper, spécialistes du café à Hauts-de-Cloques">
+  <title>O'coffee - Votre référence café Haut-de-Cloques et alentours </title>
+  <script defer src="js/header.js"></script>
+  <script defer src="js/form.js"></script>
+  <link rel="stylesheet" href="./css/reset.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/contact.css">
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+crossorigin=""/>
+<!-- Make sure you put this AFTER Leaflet's CSS -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+crossorigin=""></script>
+</head>
+
+
+
+<body>
+  <h1>Formulaire de contact</h1>
+  <form name="myForm" action="/file.php" onsubmit="return validateForm()" method="post">
+     <table class="form-style">
+        <tr>
+           <td>
+              <label>
+                 Votre nom <span class="required">*</span>
+              </label>
+           </td>
+           <td>
+              <input type="text" name="name" class="long"/>
+              <span class="error" id="errorname"></span>
+           </td>
+        </tr>
+        <tr>
+           <td>
+              <label>
+                 Votre adresse e-mail <span class="required">*</span>
+              </label>
+           </td>
+           <td>
+              <input type="email" name="email" class="long"/>
+              <span class="error" id="erroremail"></span>
+           </td>
+        </tr>
+        <tr>
+           <td>
+              <label>
+                 Message <span class="required">*</span>
+              </label>
+           </td>
+           <td>
+              <textarea name="message" class="long field-textarea"></textarea>
+              <span class="error" id="errormsg"></span>
+           </td>
+        </tr>
+        <tr>
+           <td></td>
+           <td>
+              <input type="submit" value="Envoyer">      
+              <input type="reset" value="Réinitialiser"> 
+           </td>
+        </tr>
+     </table>
+  </form>
+</body>
+</html>
