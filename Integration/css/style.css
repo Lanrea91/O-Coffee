@@ -282,7 +282,6 @@ body {
   min-width: 100%;
 }
 
-#map { height: 180px; }
 
 @media (max-width: 425px) {
   .navbar-nav {

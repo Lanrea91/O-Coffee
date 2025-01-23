@@ -23,13 +23,14 @@ const mainController = {
     try {
       const productId = Number(req.params.reference);
       const product = await dataMapper.getOneProduct(productId);
-      if (!product) {
-        return res.status(404).render("404");
-    }
     res.render("produit", {product});
     } catch (error) {
     res.status(500).send(error);
     }
+  },
+
+  showShopPage(req, res) {
+    res.render("boutique")
   },
 };
 

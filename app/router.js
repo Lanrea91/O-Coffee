@@ -12,5 +12,12 @@ router.get('/catalogue', mainController.showCatalogPage);
 //page produit
 router.get('/produit/:reference', mainController.showProductPage);
 
+//page boutique
+router.get('/boutique', mainController.showShopPage);
+
+router.use((req, res) => {
+  res.status(404).render("404");
+});
+
 // on exporte le router
 export default router;
